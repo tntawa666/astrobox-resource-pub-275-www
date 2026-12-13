@@ -7,8 +7,8 @@
     "preview": [
       "media/preview-1-basic-1200x800.webp",
       "media/preview-2-sci-1200x800.webp",
-      "media/preview-3-long-1200x800.webp",
-      "media/preview-4-error-1200x800.webp"
+      "media/preview-3-convert-1200x800.webp",
+      "media/preview-4-convert-1200x800.webp"
     ],
     "icon": "media/icon-1024.webp",
     "cover": "media/cover-1200x800.webp",
@@ -22,9 +22,49 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1.0.2",
-      "file_name": "downloads/pub.275.www.debug.1.0.2.rpk",
-      "versionCode": 3
+      "version": "1.0.3",
+      "file_name": "downloads/band9pro-10pro.pub.275.www.debug.1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb9p": {
+      "version": "1.0.3",
+      "file_name": "downloads/band9pro-10pro.pub.275.www.debug.1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb11": {
+      "version": "1.0.3",
+      "file_name": "downloads/band10-11.pub.275.www.debug.1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb11nfc": {
+      "version": "1.0.3",
+      "file_name": "downloads/band10-11.pub.275.www.debug.1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb10": {
+      "version": "1.0.3",
+      "file_name": "downloads/band10-11.pub.275.www.debug.1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb10nfc": {
+      "version": "1.0.3",
+      "file_name": "downloads/band10-11.pub.275.www.debug.1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmrw5": {
+      "version": "1.0.3",
+      "file_name": "downloads/redmiwatch5-6.pub.275.www.debug.1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmrw5xring": {
+      "version": "1.0.3",
+      "file_name": "downloads/redmiwatch5-6.pub.275.www.debug.1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmrw6": {
+      "version": "1.0.3",
+      "file_name": "downloads/redmiwatch5-6.pub.275.www.debug.1.0.3.rpk",
+      "versionCode": 4
     }
   },
   "ext": {}
