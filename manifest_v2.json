@@ -1,0 +1,31 @@
+{
+  "item": {
+    "id": "pub.275.www",
+    "restype": "quick_app",
+    "name": "环间计算器",
+    "description": "一个简洁明了的计算器，支持科学计算功能，按键大，好按。",
+    "preview": [
+      "media/preview-1-basic-1200x800.webp",
+      "media/preview-2-sci-1200x800.webp",
+      "media/preview-3-long-1200x800.webp",
+      "media/preview-4-error-1200x800.webp"
+    ],
+    "icon": "media/icon-1024.webp",
+    "cover": "media/cover-1200x800.webp",
+    "author": [
+      {
+        "name": "TNTAWA",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.2",
+      "file_name": "downloads/pub.275.www.debug.1.0.2.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {}
+}
