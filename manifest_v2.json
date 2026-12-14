@@ -1,6 +1,6 @@
 {
   "item": {
-    "id": "pub.275.www",
+    "id": "com.tntawa666.huanjian_calc",
     "restype": "quick_app",
     "name": "环间计算器",
     "description": "一个简洁明了的计算器，支持科学计算功能，按键大，好按。",
@@ -23,52 +23,52 @@
   "downloads": {
     "xmb10p": {
       "version": "1.0.3",
-      "file_name": "downloads/band9pro-10pro.pub.275.www.release.1.0.3.rpk",
+      "file_name": "downloads/band9pro-10pro.com.tntawa666.huanjian_calc.release.1.0.3.rpk",
       "versionCode": 4
     },
     "xmb9p": {
       "version": "1.0.3",
-      "file_name": "downloads/band9pro-10pro.pub.275.www.release.1.0.3.rpk",
+      "file_name": "downloads/band9pro-10pro.com.tntawa666.huanjian_calc.release.1.0.3.rpk",
       "versionCode": 4
     },
     "xmb11": {
       "version": "1.0.3",
-      "file_name": "downloads/band10-11.pub.275.www.release.1.0.3.rpk",
+      "file_name": "downloads/band10-11.com.tntawa666.huanjian_calc.release.1.0.3.rpk",
       "versionCode": 4
     },
     "xmb11nfc": {
       "version": "1.0.3",
-      "file_name": "downloads/band10-11.pub.275.www.release.1.0.3.rpk",
+      "file_name": "downloads/band10-11.com.tntawa666.huanjian_calc.release.1.0.3.rpk",
       "versionCode": 4
     },
     "xmb10": {
       "version": "1.0.3",
-      "file_name": "downloads/band10-11.pub.275.www.release.1.0.3.rpk",
+      "file_name": "downloads/band10-11.com.tntawa666.huanjian_calc.release.1.0.3.rpk",
       "versionCode": 4
     },
     "xmb10nfc": {
       "version": "1.0.3",
-      "file_name": "downloads/band10-11.pub.275.www.release.1.0.3.rpk",
+      "file_name": "downloads/band10-11.com.tntawa666.huanjian_calc.release.1.0.3.rpk",
       "versionCode": 4
     },
     "xmrw5": {
       "version": "1.0.3",
-      "file_name": "downloads/redmiwatch5-6.pub.275.www.release.1.0.3.rpk",
+      "file_name": "downloads/redmiwatch5-6.com.tntawa666.huanjian_calc.release.1.0.3.rpk",
       "versionCode": 4
     },
     "xmrw5xring": {
       "version": "1.0.3",
-      "file_name": "downloads/redmiwatch5-6.pub.275.www.release.1.0.3.rpk",
+      "file_name": "downloads/redmiwatch5-6.com.tntawa666.huanjian_calc.release.1.0.3.rpk",
       "versionCode": 4
     },
     "xmrw6": {
       "version": "1.0.3",
-      "file_name": "downloads/redmiwatch5-6.pub.275.www.release.1.0.3.rpk",
+      "file_name": "downloads/redmiwatch5-6.com.tntawa666.huanjian_calc.release.1.0.3.rpk",
       "versionCode": 4
     },
     "xmb9": {
       "version": "1.0.3",
-      "file_name": "downloads/band9.pub.275.www.release.1.0.3.rpk",
+      "file_name": "downloads/band9.com.tntawa666.huanjian_calc.release.1.0.3.rpk",
       "versionCode": 4
     }
   },
